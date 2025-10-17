@@ -1,4 +1,4 @@
-const socket = io.connect("http://https://your-server-url.glitch.me:3000");
+const socket = io.connect("https://securevideoconferencertc.onrender.com/");
 let localStream;
 let peers = {};
 let room;
